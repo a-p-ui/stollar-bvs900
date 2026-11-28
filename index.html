@@ -62,11 +62,24 @@ footer a{display:inline-block;margin:5px 1rem 0 0}
 #pirmas .guide-figure img{max-height:300px}
 #pirmas .guide-figure a{display:block}
 .steps .first-check{margin-top:12px;padding:12px;border-left:4px solid var(--berry);background:var(--bg)}
-.steps .first-next{margin-top:14px}</style>
+.steps .first-next{margin-top:14px}
+.quick-links{display:flex;flex-wrap:wrap;gap:4px 8px;margin-top:12px}
+.quick-links a{display:inline-flex;align-items:center;min-height:44px;padding:4px 8px}
+#saltiniai{scroll-margin:12px;color:var(--ink);font-size:1rem}
+.source-links{margin:0 0 .8rem;padding-left:1.3rem}
+.source-links li+li{margin-top:.25rem}
+.source-links a{margin:0;padding:.4rem 0}
+#saltiniai p{color:var(--muted);font-size:.9rem}</style>
 <script defer src="instrukcija.js"></script>
 </head>
 <body><main>
 <header class="hero"><div class="hero-copy"><p>Kamerinis vakuumavimo aparatas</p><h1>Stollar BVS900</h1><a href="#pirmas">Pradėti pirmą kartą</a></div><img src="vaizdai/virtuve.jpg" alt="Gamintojo nuotrauka. Atidarytas Stollar BVS900 ir vakuuminės pakuotės." fetchpriority="high"></header>
+<div class="quick-links" role="navigation" aria-label="Greitos nuorodos">
+<a href="#uzduotys">Visos užduotys</a>
+<a href="#valdymas">Mygtukai</a>
+<a href="#triktys">Jei nepavyko</a>
+<a href="#saltiniai">Vadovas ir nuorodos</a>
+</div>
 <section id="uzduotys" aria-labelledby="rinkis"><h2 id="rinkis" tabindex="-1">Ką nori padaryti?</h2>
 <nav aria-label="Naudojimo užduotys">
 <a href="#pirmas" class="task"><span class="task-image"><img src="vaizdai/aparatas.jpg" alt="" loading="lazy"></span><span class="task-name">Pirmasis paleidimas</span></a>
@@ -179,6 +192,19 @@ footer a{display:inline-block;margin:5px 1rem 0 0}
 </section>
 
 <section class="panel" aria-labelledby="svarbu"><h2 id="svarbu">Svarbu naudojant</h2><p>Kaitinimo elementas įkaista. Greitai gendantį maistą po vakuumavimo laikyk šaldytuve arba šaldiklyje, kaip numatyta tam produktui.</p></section>
-<footer><p>Nuotraukos ir schemos iš „Stollar“ BVS900 medžiagos.</p><a href="https://stollar.eu/en/vacuum-sealers/the-vacuum-pro-plus-vacuum-sealer-bvs900/">Gamintojo produkto puslapis</a><a href="https://stollar.eu/wp-content/uploads/2024/05/Stollar_BVS900_balt.pdf#page=12">Gamintojo vadovas lietuviškai</a></footer>
+<footer id="saltiniai" class="panel" aria-labelledby="saltiniu-antraste">
+<h2 id="saltiniu-antraste">Gamintojo vadovas ir nuorodos</h2>
+<ul class="source-links">
+<li><a href="https://stollar.eu/en/vacuum-sealers/the-vacuum-pro-plus-vacuum-sealer-bvs900/">„Stollar BVS900“ produkto puslapis</a></li>
+<li><a href="https://stollar.eu/wp-content/uploads/2024/05/Stollar_BVS900_balt.pdf#page=12">Vadovas lietuviškai, nuo 12 psl.</a></li>
+<li><a href="https://stollar.eu/wp-content/uploads/2024/05/Stollar_BVS900_balt.pdf#page=15">Dalys, skydelis ir juostelė I, 15 psl.</a></li>
+<li><a href="https://stollar.eu/wp-content/uploads/2024/05/Stollar_BVS900_balt.pdf#page=16">Pirmas naudojimas, ritinys ir maišelis, 16 psl.</a></li>
+<li><a href="https://stollar.eu/wp-content/uploads/2024/05/Stollar_BVS900_balt.pdf#page=17">Vakuuminė talpykla ir žarnelė, 17 psl.</a></li>
+<li><a href="https://stollar.eu/wp-content/uploads/2024/05/Stollar_BVS900_balt.pdf#page=21">Priežiūra ir valymas, 21 psl.</a></li>
+<li><a href="https://stollar.eu/en/appliances/stollar-vacuum-pro-plus-bvs900-recipes/">Gamintojo receptai šiam modeliui</a></li>
+<li><a href="https://stollar.eu/en/service/">„Stollar“ techninė priežiūra Lietuvoje</a></li>
+</ul>
+<p>Instrukcijos nuotraukos ir schemos iš „Stollar BVS900“ medžiagos.</p>
+</footer>
 </main></body>
 </html>
