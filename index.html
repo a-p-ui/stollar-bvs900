@@ -58,14 +58,18 @@ details p{padding-bottom:10px}
 footer{margin-top:23px;color:var(--muted);font-size:.93rem}
 footer a{display:inline-block;margin:5px 1rem 0 0}
 @media(max-width:570px){main{width:calc(100% - 24px);margin-top:12px}.hero{grid-template-columns:1fr}.hero-copy{padding:22px}.hero img{height:175px;min-height:0;object-position:center 54%}nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.task-image{height:89px}.task-name{padding:8px 10px}.keys button{font-size:.92rem}}
-@media print{nav,.hero a,.back,.pager,.counter,.keys,.controls-note{display:none}article[hidden],.steps li[hidden]{display:block!important}.panel{break-inside:avoid}}</style>
+@media print{nav,.hero a,.back,.pager,.counter,.keys,.controls-note{display:none}article[hidden],.steps li[hidden]{display:block!important}.panel{break-inside:avoid}}#pirmas .guide-figure .figure-image{width:min(100%,560px)}
+#pirmas .guide-figure img{max-height:300px}
+#pirmas .guide-figure a{display:block}
+.steps .first-check{margin-top:12px;padding:12px;border-left:4px solid var(--berry);background:var(--bg)}
+.steps .first-next{margin-top:14px}</style>
 <script defer src="instrukcija.js"></script>
 </head>
 <body><main>
-<header class="hero"><div class="hero-copy"><p>Kamerinis vakuumavimo aparatas</p><h1>Stollar BVS900</h1><a href="#uzduotys">Pasirinkti užduotį</a></div><img src="vaizdai/virtuve.jpg" alt="Gamintojo nuotrauka. Atidarytas Stollar BVS900 ir vakuuminės pakuotės." fetchpriority="high"></header>
+<header class="hero"><div class="hero-copy"><p>Kamerinis vakuumavimo aparatas</p><h1>Stollar BVS900</h1><a href="#pirmas">Pradėti pirmą kartą</a></div><img src="vaizdai/virtuve.jpg" alt="Gamintojo nuotrauka. Atidarytas Stollar BVS900 ir vakuuminės pakuotės." fetchpriority="high"></header>
 <section id="uzduotys" aria-labelledby="rinkis"><h2 id="rinkis" tabindex="-1">Ką nori padaryti?</h2>
 <nav aria-label="Naudojimo užduotys">
-<a href="#pirmas" class="task"><span class="task-image"><img src="vaizdai/aparatas.jpg" alt="" loading="lazy"></span><span class="task-name">Įjungti pirmą kartą</span></a>
+<a href="#pirmas" class="task"><span class="task-image"><img src="vaizdai/aparatas.jpg" alt="" loading="lazy"></span><span class="task-name">Pirmasis paleidimas</span></a>
 <a href="#produktai" class="task"><span class="task-image"><img src="vaizdai/maiselio-anga.jpg" alt="" loading="lazy"></span><span class="task-name">Vakuumuoti maišelį</span></a>
 <a href="#ritinys" class="task"><span class="task-image"><img src="vaizdai/skydelis.jpg" alt="" loading="lazy"></span><span class="task-name">Pasidaryti maišelį iš ritinio</span></a>
 <a href="#skysciai" class="task"><span class="task-image"><img src="vaizdai/pakuotes.jpg" alt="" loading="lazy"></span><span class="task-name">Supakuoti sriubą ar padažą</span></a>
@@ -76,11 +80,37 @@ footer a{display:inline-block;margin:5px 1rem 0 0}
 
 <section id="vedliai" aria-label="Užduočių žingsniai">
 <article class="panel" id="pirmas">
-<h2 tabindex="-1">Įjungti pirmą kartą</h2>
+<h2 tabindex="-1">Pirmasis paleidimas</h2>
 <ol class="steps">
-<li><h3>Nuimk pakuotę</h3><p>Atjunk aparatą nuo elektros. Nuimk transportavimo juosteles ir reklaminius lipdukus. Kameros viduje palik rudą sandarinimo juostelę.</p><figure class="guide-figure"><div class="figure-image "><img src="vaizdai/kamera.jpg" alt="Atidarytas BVS900 su raidėmis pažymėtomis kameros dalimis" loading="lazy"></div><figcaption>Kameros dalys gamintojo brėžinyje, 15 psl.</figcaption></figure></li>
-<li><h3>Paruošk darbo vietą</h3><p>Pastatyk aparatą ant lygaus, sauso stalviršio. Korpusą nuvalyk minkšta drėgna šluoste ir nusausink.</p><figure class="guide-figure"><div class="figure-image "><img src="vaizdai/aparatas.jpg" alt="BVS900 su uždarytu dangčiu" loading="lazy"></div><figcaption>BVS900 turi permatomą dangtį. Gamintojo nuotrauka.</figcaption></figure></li>
-<li><h3>Įjunk aparatą</h3><p>Įkišk kištuką į lizdą. Maitinimo jungiklį aparato nugarėlėje perjunk į įjungimo padėtį.</p><figure class="guide-figure"><div class="figure-image "><img src="vaizdai/kamera.jpg" alt="BVS900 schema, kurioje M žymi maitinimo jungiklį" loading="lazy"><span class="pin" aria-hidden="true" style="--x:94%;--y:77%"></span></div><figcaption>M žymi aparato nugarėlėje esantį maitinimo jungiklį.</figcaption></figure></li>
+<li>
+  <h3>Atjunk aparatą ir nuimk pakuotę</h3>
+  <p>Palik kištuką ištrauktą. Nuimk transportavimo juosteles, pakuotės medžiagas ir reklaminius lipdukus. Pakelk dangtį. Kameros viduje esančią rudą sandarinimo juostelę palik vietoje.</p>
+  <figure class="guide-figure"><div class="figure-image"><a href="vaizdai/atvira-kamera.jpg" target="_blank" rel="noopener"><img src="vaizdai/atvira-kamera.jpg" alt="Atidarytas BVS900, matyti dangtis ir kameros forma"></a></div><figcaption>Atidaryta kamera gamintojo nuotraukoje. Paspausk nuotrauką, kad padidintum.</figcaption></figure>
+  <figure class="guide-figure"><div class="figure-image"><a href="vaizdai/priekine-juosta.jpg" target="_blank" rel="noopener"><img src="vaizdai/priekine-juosta.jpg" alt="BVS900 schemos priartinimas. H yra sandarinimo elementas, J maišelio fiksatorius."></a></div><figcaption>Prie priekio gamintojas žymi sandarinimo elementą H ir maišelio fiksatorių J. Nuimk tik pakuotę.</figcaption></figure>
+</li>
+<li>
+  <h3>Patikrink kameros tarpiklį</h3>
+  <p>Apžiūrėk atidarytos kameros kraštą. Vadove G žymi aplink kamerą sumontuotą putų tarpiklį. Jis turi būti švarus, sausas ir savo vietoje.</p>
+  <p class="first-check"><strong>Radus atskirą storą juodą detalę.</strong> Prieš jungdamas aparatą palygink kameros kraštą su brėžiniu. Jei tarpiklio trūksta, jis iškritęs ar atskiros detalės paskirtis neaiški, sustok ir išsiaiškink jos vietą. G žymė parodo gamyklinio tarpiklio vietą.</p>
+  <figure class="guide-figure"><div class="figure-image"><a href="vaizdai/tarpiklis-g.jpg" target="_blank" rel="noopener"><img src="vaizdai/tarpiklis-g.jpg" alt="Priartinta gamintojo schema su G nuoroda į tarpiklį kameros krašte"></a><span class="pin" aria-hidden="true" style="--x:24.5%;--y:42%"></span></div><figcaption>G žymės linija veda į kameros tarpiklį. Gamintojo vadovas, 15 psl.</figcaption></figure>
+</li>
+<li>
+  <h3>Nuvalyk ir pastatyk aparatą</h3>
+  <p>Korpusą nuvalyk minkšta drėgna šluoste ir nusausink. Aparatą pastatyk ant lygaus, sauso stalviršio, toliau nuo jo krašto.</p>
+  <figure class="guide-figure"><div class="figure-image"><img src="vaizdai/aparatas.jpg" alt="BVS900 aparato korpusas ir permatomas dangtis"></div><figcaption>Gamintojo nuotrauka.</figcaption></figure>
+</li>
+<li>
+  <h3>Įjunk nugarėlėje esantį jungiklį</h3>
+  <p>Jei kameros tarpiklis savo vietoje ir visos dalys aiškios, įkišk kištuką į lizdą. Nugarėlėje esantį jungiklį perjunk į padėtį „ON“.</p>
+  <figure class="guide-figure"><div class="figure-image"><a href="vaizdai/jungiklis-m.jpg" target="_blank" rel="noopener"><img src="vaizdai/jungiklis-m.jpg" alt="Gamintojo brėžinio dešinėje M rodo maitinimo jungiklio vietą aparato nugarėlėje"></a></div><figcaption>M žymi jungiklį. Šioje schemoje jis parodytas aparato nugarėlės pusėje.</figcaption></figure>
+</li>
+<li>
+  <h3>Pirmam bandymui pasirink sausą produktą</h3>
+  <p>Imk aparatui skirtą, iki 25 cm pločio maišelį. Įdėk sausą produktą, ištiesink maišelio angą ir pereik prie maišelio įstatymo. Pasirink įprastą vakuumo stiprumą bei sandarinimo trukmę. Uždarius dangtį ciklas paleidžiamas trumpai spustelėjus „Auto / Cancel“.</p>
+  <figure class="guide-figure"><div class="figure-image"><a href="vaizdai/maiselio-anga.jpg" target="_blank" rel="noopener"><img src="vaizdai/maiselio-anga.jpg" alt="Maišelio angos pjūvis. Viena plėvelės pusė virš fiksavimo juostos, kita po ja."></a></div><figcaption>Atviras maišelio galas apgaubia fiksavimo juostą. Gamintojo vadovas, 16 psl.</figcaption></figure>
+  <figure class="guide-figure"><div class="figure-image figure-controls"><img src="vaizdai/paleidimo-mygtukas.jpg" alt="Priartintas skydelio vidurys su eigos lemputėmis ir Auto bei Cancel mygtuku"></div><figcaption>„Auto / Cancel“ yra iškart dešiniau eigos lempučių.</figcaption></figure>
+  <p class="first-next"><a href="#produktai">Atidaryti maišelio vakuumavimo vedlį</a></p>
+</li>
 </ol></article>
 
 <article class="panel" id="produktai">
